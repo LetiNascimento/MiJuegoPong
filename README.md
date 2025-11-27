@@ -40,7 +40,7 @@ pip install pygame
 1. Clonar este repositorio:
 
 ```bash
-git clone <URL-DE-TU-REPO>
+git clone (https://github.com/LetiNascimento/MiJuegoPong/tree/main)
 ```
 
 2. Entrar a la carpeta del proyecto:
