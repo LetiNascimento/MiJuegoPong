@@ -92,7 +92,3 @@ MiJuegoTenis/
 Leticia Nascimento
 
 ---
-
-Si querés, puedo hacer una **versión más corta y visual**, tipo estilo “README de juego indie” que queda más atractivo en GitHub y no tan técnico.
-
-¿Querés que haga esa versión también?
